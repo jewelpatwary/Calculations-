@@ -1,0 +1,212 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --calc-accent: #43a047;
+  --calc-accent-soft: #76c179;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+    font-family: 'DM Sans', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+.calc-numerals {
+  font-variant-numeric: tabular-nums;
+}
+
+.calc-font-italic-sans {
+  font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif;
+  font-style: italic;
+}
+
+.calc-font-regular-sans {
+  font-family: 'Plus Jakarta Sans', 'DM Sans', system-ui, sans-serif;
+  font-style: normal;
+}
+
+.calc-font-dm-sans {
+  font-family: 'DM Sans', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-outfit {
+  font-family: 'Outfit', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-poppins {
+  font-family: 'Poppins', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-montserrat {
+  font-family: 'Montserrat', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-urbanist {
+  font-family: 'Urbanist', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-manrope {
+  font-family: 'Manrope', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-sora {
+  font-family: 'Sora', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-syne {
+  font-family: 'Syne', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-bricolage {
+  font-family: 'Bricolage Grotesque', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-oswald {
+  font-family: 'Oswald', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-bebas-neue {
+  font-family: 'Bebas Neue', sans-serif;
+  font-style: normal;
+  letter-spacing: 0.03em;
+}
+
+.calc-font-anton {
+  font-family: 'Anton', sans-serif;
+  font-style: normal;
+  letter-spacing: 0.02em;
+}
+
+.calc-font-playfair {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-style: normal;
+}
+
+.calc-font-serif,
+.calc-font-lora {
+  font-family: 'Lora', Georgia, serif;
+  font-style: normal;
+}
+
+.calc-font-fraunces {
+  font-family: 'Fraunces', Georgia, serif;
+  font-style: normal;
+}
+
+.calc-font-cinzel {
+  font-family: 'Cinzel', Georgia, serif;
+  font-style: normal;
+}
+
+.calc-font-comfortaa {
+  font-family: 'Comfortaa', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-fredoka {
+  font-family: 'Fredoka', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-pacifico {
+  font-family: 'Pacifico', cursive;
+  font-style: normal;
+}
+
+.calc-font-caveat {
+  font-family: 'Caveat', cursive;
+  font-style: normal;
+}
+
+.calc-font-orbitron {
+  font-family: 'Orbitron', sans-serif;
+  font-style: normal;
+}
+
+.calc-font-silkscreen {
+  font-family: 'Silkscreen', monospace;
+  font-style: normal;
+}
+
+.calc-font-mono,
+.calc-font-jetbrains-mono {
+  font-family: 'JetBrains Mono', ui-monospace, monospace;
+  font-style: normal;
+}
+
+.calc-font-space-mono {
+  font-family: 'Space Mono', ui-monospace, monospace;
+  font-style: normal;
+}
+
+.calc-font-fira-code {
+  font-family: 'Fira Code', ui-monospace, monospace;
+  font-style: normal;
+}
+
+/* Custom draggable slider line */
+input[type='range'].calc-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type='range'].calc-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--calc-accent);
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: grab;
+  transition: transform 0.12s ease;
+}
+
+input[type='range'].calc-slider::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.15);
+}
+
+input[type='range'].calc-slider::-moz-range-thumb {
+  width: 20px;
+  height: 20px;
+  border-radius: 9999px;
+  background: var(--calc-accent);
+  border: 2px solid #ffffff;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25);
+  cursor: grab;
+}
+
+@keyframes calc-caret-blink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.calc-caret-blink {
+  animation: calc-caret-blink 1.05s infinite;
+}
+
