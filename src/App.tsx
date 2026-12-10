@@ -33,7 +33,7 @@ const DEFAULT_SETTINGS: CalculatorSettings = {
   accentColor: '#43A047',
   roundedButtons: false,
   fontChoice: 'italic-sans',
-  appName: 'LedgerCalc',
+  appName: 'Abc Calculator',
   showMemoryButtons: false,
   enableDoubleZero: true,
   enableTripleZero: false,
@@ -106,6 +106,9 @@ export default function App() {
         };
         merged.historyFontSize =
           legacyMap[String(merged.historyFontSize)] ?? 19;
+      }
+      if (!parsed.appName || parsed.appName === 'LedgerCalc') {
+        merged.appName = 'Abc Calculator';
       }
       return merged;
     } catch {
@@ -194,7 +197,7 @@ export default function App() {
     const root = document.documentElement;
     root.style.setProperty('--calc-accent', settings.accentColor);
     root.style.setProperty('--calc-accent-soft', lightenHex(settings.accentColor, 0.36));
-    document.title = settings.appName || 'LedgerCalc';
+    document.title = settings.appName || 'Abc Calculator';
     const themeMeta = document.querySelector<HTMLMetaElement>('meta[name="theme-color"]');
     if (themeMeta) {
       themeMeta.content = isDark ? '#111317' : settings.accentColor;

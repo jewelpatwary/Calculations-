@@ -1,5 +1,5 @@
 {
-  "name": "LedgerCalc",
+  "name": "Abc Calculator",
   "description": "A clean, touch-first calculator with live expression evaluation, persistent calculation history, item protection, scientific mode, and unit conversions.",
   "requestFramePermissions": [],
   "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]

@@ -21,8 +21,8 @@ export default defineConfig(() => {
         ],
         manifest: {
           id: '/',
-          name: 'LedgerCalc',
-          short_name: 'LedgerCalc',
+          name: 'Abc Calculator',
+          short_name: 'Abc Calculator',
           description:
             'A clean, touch-first calculator with live expression evaluation, persistent calculation history, item protection, scientific mode, and unit conversions.',
           theme_color: '#43A047',

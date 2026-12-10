@@ -352,7 +352,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 value={tempAppName}
                 onChange={(e) => setTempAppName(e.target.value)}
                 maxLength={32}
-                placeholder="LedgerCalc"
+                placeholder="Abc Calculator"
                 className="w-full px-3 py-2.5 rounded-lg border border-[#D8DCE0] dark:border-[#343942] bg-[#F8F9FA] dark:bg-[#14171C] text-[#212427] dark:text-[#F1F3F5] focus:outline-none focus:ring-2 focus:ring-[var(--calc-accent)]"
               />
               <div className="flex justify-end gap-2">
@@ -366,7 +366,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
                 <button
                   type="button"
                   onClick={() => {
-                    const cleaned = tempAppName.trim() || 'LedgerCalc';
+                    const cleaned = tempAppName.trim() || 'Abc Calculator';
                     onUpdate({ ...settings, appName: cleaned });
                     setActiveDialog(null);
                     onToast(`App name updated to "${cleaned}"`);
